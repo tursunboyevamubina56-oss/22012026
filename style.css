@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav_top{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 130px;
+}
+.nav_top a{
+    font-size: 20px;
+    color: black;
+
+}
+.nav_top a:hover{
+    color: chocolate;
+}
+.nav_top a button{
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+     border-radius: 8px;
+     border: 2px solid orange;
+     color: orange;
+     background-color: white;
+}
+.header_top{
+    background: url(bacground.png) no-repeat center/cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    margin-bottom: 50px;
+   
+
+}
+.left p {
+    font-size: 30px;
+         margin-bottom: 30px;
+}
+.header_button{
+       padding-left: 52px;
+    padding-right: 52px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+     border-radius: 8px;
+   border: none;
+     background-color: red;
+}
+h2{
+    text-align: center;
+    margin-bottom: 60px;
+}
+.main_top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 90px;
+}
+.main_right p{
+    font-size: 23px;
+
+}
+.main_right h4{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.right img{
+
+    
+}
+.main_middle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.main_middle p{
+    font-size: 23px;
+
+}
+.main_middle h4{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.main_end{
+    height: 600px;
+    background-color: #0EB4C1;
+}
+ h3{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 30px;
+   
+ }
+.main_box{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    margin-top: 120px;
+}
+.karta{
+    height: 300px;
+    width: 400px;
+    background-color: white;
+    
+}
+.quiz{
+    height: 300px;
+    width: 400px;
+     background-color: white;
+   
+}
+.jon{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 35px;
+    width: 360px;
+   border-radius: 3px;
+   background-color: white;
+   border:1px solid gray;
+   margin-left: 20px;
+   margin-top: 20px;
+   padding-left: 8px;
+  
+}
+.jon-last{
+    text-align: center;
+       height: 35px;
+    width: 360px;
+   border-radius: 3px;
+   border:1px solid gray;
+   margin-left: 20px;
+   margin-top: 20px;
+   padding-left: 8px;
+   background-color: greenyellow;
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+    color: white;
+    
+}
+.footer_top{
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    color: white;
+}
